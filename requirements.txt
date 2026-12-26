@@ -12,3 +12,4 @@ python-dotenv
 pypdf
 chromadb
 rank_bm25
+tokenizers<1  # Chroma's local model does not work with tokenizers 1.0 yet

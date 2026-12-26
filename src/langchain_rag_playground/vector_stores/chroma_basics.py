@@ -157,8 +157,8 @@ def langchain_metadata_filtering(query: str, n_results: int = 5) -> None:
 
 
 if __name__ == "__main__":
-    # chroma_raw_search("Hallo, world")
+    chroma_raw_search("Hallo, world")
     # print_embeddings_info()
     # langchain_chroma_search("What is LangChain?")
     # langchain_chroma_search_with_scores("What is LangChain?")
-    langchain_metadata_filtering("What is a vector database?")
+    # langchain_metadata_filtering("What is a vector database?")

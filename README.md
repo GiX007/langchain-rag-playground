@@ -45,6 +45,8 @@ Each script tries one idea and prints what happens.
 
    Never commit `.env` (it is already in `.gitignore`).
 
+   **Note:** `pyproject.toml`, `.python-version`, `.gitignore` and the `src/` layout were first created with `uv init`. You don't need to run it again after cloning.
+
 
 ## Run
 
