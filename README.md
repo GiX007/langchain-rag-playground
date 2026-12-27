@@ -40,6 +40,7 @@ Each script tries one idea and prints what happens.
    ANTHROPIC_API_KEY=...              # only for check_setup.py
    LANGSMITH_API_KEY=...              # only for the production/ scripts
    LANGSMITH_TRACING=false            # scripts that trace turn it on themselves
+   LANGSMITH_PROJECT=langchain-rag-playground
    SUPABASE_DATABASE_URL=postgresql+psycopg://...   # optional, for the Supabase scripts
    ```
 
@@ -112,4 +113,4 @@ Other folders:
 - [LangSmith](https://docs.langchain.com/langsmith/observability)
 - [Chroma](https://docs.trychroma.com/)
 - [Supabase pgvector](https://supabase.com/docs/guides/database/extensions/pgvector)
-- Production RAG course code by (pdichone): [Part 1](https://github.com/pdichone/production-course-main-code/tree/main), [Part 2](https://github.com/pdichone/fcc-production-rag-part-6)
+- Production RAG course (pdichone): [Part 1](https://github.com/pdichone/production-course-main-code/tree/main), [Part 2](https://github.com/pdichone/fcc-production-rag-part-6)
