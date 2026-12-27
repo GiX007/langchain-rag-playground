@@ -14,7 +14,7 @@ from langsmith import traceable
 load_dotenv()  # Load API keys from .env
 
 
-# Turn on LangSmith tracing for this script (keep LANGSMITH_TRACING=false in .env)
+# Enable LangSmith tracing for this script (keep LANGSMITH_TRACING=false in .env)
 os.environ["LANGSMITH_TRACING"] = "true"
 
 

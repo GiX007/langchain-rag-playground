@@ -173,3 +173,5 @@ for query in test_queries:
 
 # During retrieval quality check we observe that for structured documents (with clear headers/sections), recursive character chunking often retrieves cleaner,
 # more focused results than semantic chunking. Semantic chunking tends to perform better on unstructured text where topic shifts are not explicitly marked by headings.
+# Here (1 document, 4 questions): recursive found the answer 4/4 times, semantic 3/4. Recursive kept one section per chunk, while semantic mixed topics
+# and split "Error Handling" in two. The unstructured text case is not tested here.

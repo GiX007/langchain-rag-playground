@@ -156,9 +156,26 @@ def langchain_metadata_filtering(query: str, n_results: int = 5) -> None:
         print(f"Result {i + 1}: {doc.page_content} (Source: {doc.metadata['source']}, Topic: {doc.metadata['topic']})")
 
 
+def chroma_hnsw_settings() -> None:
+    """Create an in-memory Chroma collection with custom HNSW index settings and print them."""
+    client = chromadb.Client()
+    collection = client.create_collection(
+        name="hnsw_collection",
+        configuration={
+            "hnsw": {
+                "max_neighbors": 16,  # M: links per vector. Higher = more accurate, more RAM
+                "ef_construction": 100,  # Effort when building the index. Higher = better index, slower build
+                "ef_search": 50,  # Candidates checked per search. Higher = more accurate, slower
+            }
+        },
+    )
+    print(collection.configuration_json["hnsw"])
+
+
 if __name__ == "__main__":
     chroma_raw_search("Hallo, world")
     # print_embeddings_info()
     # langchain_chroma_search("What is LangChain?")
     # langchain_chroma_search_with_scores("What is LangChain?")
     # langchain_metadata_filtering("What is a vector database?")
+    # chroma_hnsw_settings()
