@@ -82,7 +82,7 @@ Suggested learning order, top to bottom:
 
 Other folders:
 
-- `docs/`: sample .txt and .pdf files used by the scripts
+- `docs/`: PDF notes (basic RAG, loaders, failures and fixes, advanced techniques, production) and sample files used by the scripts
 - `data/`: local Chroma databases created by the scripts (not committed)
 
 
@@ -113,4 +113,4 @@ Other folders:
 - [LangSmith](https://docs.langchain.com/langsmith/observability)
 - [Chroma](https://docs.trychroma.com/)
 - [Supabase pgvector](https://supabase.com/docs/guides/database/extensions/pgvector)
-- Production RAG tutorial (pdichone): [Part 1](https://github.com/pdichone/production-course-main-code/tree/main), [Part 2](https://github.com/pdichone/fcc-production-rag-part-6), , [Video](https://www.youtube.com/watch?v=mHxLXzYjQRE)
+- Production RAG tutorial (pdichone): [Part 1](https://github.com/pdichone/production-course-main-code/tree/main), [Part 2](https://github.com/pdichone/fcc-production-rag-part-6), [Video](https://www.youtube.com/watch?v=mHxLXzYjQRE)
