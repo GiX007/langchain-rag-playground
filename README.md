@@ -5,6 +5,40 @@ loading, chunking, embeddings, vector stores, retrieval, full RAG pipelines, and
 Each script tries one idea and prints what happens.
 
 
+## Motivation
+
+### Why build a RAG?
+
+Companies have the answers, but they are lost in thousands of pages. They are also spread across many departments and places: emails, shared folders, PDFs, different programs. People search in many places, or ask colleagues and wait. A RAG brings these documents together, finds the right text and gives it to a model, which writes the answer.
+
+- **Less time:** people ask a question, instead of searching in files.
+- **Lower cost:** fewer hours of work and fewer mistakes.
+- **Trust:** every answer can show its source.
+- **Knowledge stays:** when an experienced person leaves, the documents still answer.
+
+### Why a RAG and not just a giant model?
+
+Models like GPT, Claude and Gemini know a lot, but they do not know a company's private documents.
+
+- **Private data:** contracts, prices, profits and procedures are not on the internet, so the model never learned them.
+- **Safety:** the documents stay in our own database. The model sees only the few pieces it needs. With local models, nothing leaves the company.
+- **Access:** we can limit which documents each user sees.
+- **Fresh data:** when a document changes, we can update the database. No new training.
+- **Cost and speed:** we send a few pages, not thousands, in every question.
+
+For a few small files, we do not need a RAG. A normal chat with a big model is enough.
+
+### Where can it help?
+
+| Who | Example question | What they gain |
+|---|---|---|
+| Technicians | "What does error E47 mean on this machine?" | Faster repairs |
+| Shipping companies | "Who pays for the delay in this contract?" | Fewer hours in contracts |
+| Law and accounting firms | "Did we have a similar case before?" | Less search in old files |
+| Finance companies | "What does the new rule ask from us?" | Fewer mistakes and fines |
+| Hotel groups | "What is our procedure for a late cancellation?" | Faster training of new staff |
+
+
 ## Contents
 
 - [Setup](#setup)
@@ -88,23 +122,13 @@ Other folders:
 
 ## Future experiments
 
-- Load many files at once: a whole folder (`DirectoryLoader`) with mixed types (PDF, Word, HTML), instead of one .txt and one .pdf.
-- Load other sources: YouTube transcripts (`YoutubeLoader`) and web pages (`WebBaseLoader`).
-- Handle hard PDFs: scanned pages (OCR), tables and images (e.g. `PyMuPDFLoader`, Unstructured).
-- Handle big, badly encoded or broken files without crashing the whole load.
-- Build a real knowledge base from the PDFs in `docs/` and ask questions across all of them.
-- Keep source and page in metadata and show citations in every answer.
-- Tune chunk size and overlap on real documents and measure the effect on retrieval.
-- Add a reranker (cross-encoder or Cohere Rerank) after hybrid search.
-- Turn the exact-match cache into a real semantic cache (embed the query, match by similarity).
-- Try local, open models for chat and embeddings (Ollama, Hugging Face) and compare with OpenAI.
-- Add access control so users only retrieve documents they are allowed to see.
+- Load mixed files (PDF, Word, HTML), including scanned pages and tables, from different sources (shared folders, emails, web pages).
+- Build a small eval set (questions + expected answers) and measure retrieval and answer quality.
 - Test retrieval in Greek vs English with multilingual embedding models.
-- Build a small eval set (questions + expected answers) and measure retrieval (recall@k) and answer quality (LangSmith evals or RAGAS).
-- Update the index when documents change or are deleted, without rebuilding everything (LangChain indexing API).
-- Switch LLM providers through config, with retries, timeouts and a fallback model.
+- Add access control, so users only find documents they are allowed to see.
+- Try local, open models for chat and embeddings (Ollama, Hugging Face) and compare with OpenAI.
+- Update the index when documents change, without rebuilding everything.
 - Agentic RAG with LangGraph: let the model decide when to retrieve and rewrite bad queries.
-- Pin dependency versions (`pyproject.toml` + `uv.lock`) for reproducible installs.
 
 
 ## Sources
