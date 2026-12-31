@@ -138,4 +138,5 @@ Other folders:
 - [Chroma](https://docs.trychroma.com/)
 - [Supabase pgvector](https://supabase.com/docs/guides/database/extensions/pgvector)
 - Production RAG tutorial (pdichone): [Part 1](https://github.com/pdichone/production-course-main-code/tree/main), [Part 2](https://github.com/pdichone/fcc-production-rag-part-6), [Video](https://www.youtube.com/watch?v=mHxLXzYjQRE)
+- RAG from Scratch (LangChain): [Code](https://github.com/langchain-ai/rag-from-scratch), [Video](https://www.youtube.com/watch?v=sVcwVQRHIc8)
 - My RAG course notes: [agent-labs](https://github.com/GiX007/agent-labs#rag-course), from [Retrieval Augmented Generation (RAG), DeepLearning.AI](https://www.deeplearning.ai/courses/retrieval-augmented-generation)
